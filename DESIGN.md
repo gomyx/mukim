@@ -1,0 +1,9 @@
+# divog design notes
+
+These design notes explain why divog keeps its icc lint report sorted, small and free of runtime dependencies.
+
+Goal: icc lint for image metadata. Non-goals: anything beyond that.
+
+- Results sorted before printing.
+- Works offline; nothing to install.
+- Metadata can leak location and device details when images are shared, so this case is handled explicitly.
