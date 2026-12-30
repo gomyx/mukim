@@ -1,0 +1,9 @@
+# zicel design notes
+
+These design notes explain why zicel keeps its burst fix report sorted, small and free of runtime dependencies.
+
+Scope: burst fix for log files, nothing else.
+
+- Deterministic output: findings are sorted before printing.
+- No network access and no dependencies.
+- Multi-line stack traces break line-oriented tools, so the parser treats that case explicitly.
