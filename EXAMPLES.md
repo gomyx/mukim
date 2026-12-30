@@ -1,0 +1,31 @@
+# tudix examples
+
+Worked examples for tudix: each one shows a small input with a text check problem and the exact report it produces.
+
+## Example 1
+
+```
+$ tudix sample1.txt
+tudix: tag 1: warn (text check)
+```
+
+Exit status: 1.
+
+## Example 2
+
+```
+$ tudix sample2.txt
+tudix: tag 2: warn (text check)
+```
+
+Exit status: 1.
+
+## Example 3
+
+```
+$ tudix sample3.txt
+tudix: tag 3: warn (text check)
+```
+
+Exit status: 1.
+
