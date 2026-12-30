@@ -1,0 +1,9 @@
+# gacom design notes
+
+These design notes explain why gacom keeps its hsl map report sorted, small and free of runtime dependencies.
+
+Covers hsl map for color values. Out of scope: everything else.
+
+- Reproducible output, ordered findings.
+- Offline, no packages beyond the standard library.
+- WCAG contrast uses relative luminance, not perceived lightness, so this case is handled explicitly.
